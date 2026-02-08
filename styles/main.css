@@ -1,0 +1,39 @@
+nav ul {
+    background-color: #740000;
+    padding: 10px;
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #58a9f0;
+}
+
+nav ul li a:hover {
+    color: #521cf4;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #320f0f;
+    padding: 8px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #bbafaf;
+}
+
+.bordered-image {
+    border: 3px solid #163a08;
+}
